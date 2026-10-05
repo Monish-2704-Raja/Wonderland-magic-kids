@@ -1,0 +1,6 @@
+{
+  "name": "Wonderland - Magical Kids Tour Discovery",
+  "description": "A magical child-first local adventure discovery app for kids aged 5-8 with Wondi the explorer mascot, storybook maps, collectible badges, and grown-up approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
